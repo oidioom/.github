@@ -1,57 +1,36 @@
 <p align="center">
-  <a href="https://oidioom.com"><img src="https://raw.githubusercontent.com/oidioom/.github/main/assets/oidioom-logo.svg" width="96" alt="Oidioom"></a>
+  <a href="https://oidioom.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/hero-light.svg">
+      <img alt="Oidioom — One ecosystem, one account, many products." src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/hero-dark.svg" width="100%">
+    </picture>
+  </a>
 </p>
-
-<h1 align="center">Oidioom</h1>
 
 <p align="center">
-  One ecosystem, one account, many products — independent software &amp; design studio.
+  <a href="https://oidioom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-web-light.svg"><img alt="oidioom.com" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-web-dark.svg" height="34"></picture></a>
+  <a href="https://gear.oidioom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-gear-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-gear-light.svg"><img alt="gear.oidioom.com" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-gear-dark.svg" height="34"></picture></a>
+  <a href="https://modrinth.com/organization/oidioomstudio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-modrinth-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-modrinth-light.svg"><img alt="Modrinth" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-modrinth-dark.svg" height="34"></picture></a>
+  <a href="https://www.instagram.com/oidioom"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-instagram-light.svg"><img alt="Instagram" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-instagram-dark.svg" height="34"></picture></a>
+  <a href="mailto:info@oidioom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-email-light.svg"><img alt="Email" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-email-dark.svg" height="34"></picture></a>
+  <a href="https://l.oidioom.com/tariksby"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-founder-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-founder-light.svg"><img alt="Founder" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/pill-founder-dark.svg" height="34"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://oidioom.com"><b>oidioom.com</b></a> &nbsp;·&nbsp;
-  <a href="https://gear.oidioom.com">Gear</a> &nbsp;·&nbsp;
-  <a href="https://modrinth.com/organization/oidioomstudio">Modrinth</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/oidioom">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:info@oidioom.com">info@oidioom.com</a> &nbsp;·&nbsp;
-  <a href="https://l.oidioom.com/tariksby">Founder</a>
+  <a href="https://github.com/tariksharabaty/oidioom-web"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-web-light.svg"><img alt="Web Ecosystem" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-web-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/tariksharabaty/gear"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-desktop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-desktop-light.svg"><img alt="Desktop Software" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-desktop-dark.svg" width="49%"></picture></a>
+  <br>
+  <a href="https://github.com/tariksharabaty/sayflow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mobile-light.svg"><img alt="Mobile Products" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mobile-dark.svg" width="49%"></picture></a>
+  <a href="https://modrinth.com/organization/oidioomstudio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mods-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mods-light.svg"><img alt="Game Tooling" src="https://raw.githubusercontent.com/oidioom/.github/main/assets/ui/eco-mods-dark.svg" width="49%"></picture></a>
 </p>
-
----
-
-### Ecosystem
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Web &amp; Desktop</b><br><br>
-      · <a href="https://github.com/tariksharabaty/oidioom-web"><b>oidioom-web</b></a> — Multi-site web platform, unified accounts &amp; portals<br>
-      · <a href="https://github.com/tariksharabaty/gear"><b>gear</b></a> — Next-gen unified PC game launcher (Tauri, Rust, SolidJS)
-    </td>
-    <td width="50%" valign="top">
-      <b>Mobile</b><br><br>
-      · <a href="https://github.com/tariksharabaty/sayflow"><b>sayflow</b></a> — Smart counters, timers &amp; Pomodoro (MIT)<br>
-      · <a href="https://github.com/tariksharabaty/kampus-asistani"><b>kampus-asistani</b></a> — Smart campus companion<br>
-      · <a href="https://github.com/tariksharabaty/nefs"><b>nefs</b></a> — Ad-free Islamic lifestyle &amp; guidance<br>
-      · <a href="https://github.com/tariksharabaty/pharmago"><b>pharmago</b></a> — On-duty pharmacies, SOS &amp; first aid<br>
-      · <a href="https://github.com/tariksharabaty/neonik"><b>neonik</b></a> — Glowing neon &amp; LED marquee sign
-    </td>
-  </tr>
-</table>
 
 <details>
-<summary><b>Game Tooling &amp; Fabric Mods (12 repositories)</b></summary>
+<summary><b>All Ecosystem Repositories</b></summary>
 <br>
 
-- **[o-lib](https://github.com/tariksharabaty/o-lib)** — Core library, Stone UI framework & config system
-- **[advanced-enchant](https://github.com/tariksharabaty/advanced-enchant)** · **[fast-miner](https://github.com/tariksharabaty/fast-miner)** · **[fast-tree](https://github.com/tariksharabaty/fast-tree)** · **[purple-stick](https://github.com/tariksharabaty/purple-stick)**
-- **[slot-for-elytra](https://github.com/tariksharabaty/slot-for-elytra)** · **[bonebone](https://github.com/tariksharabaty/bonebone)** · **[crystal-wand](https://github.com/tariksharabaty/crystal-wand)** · **[mega-copper-golems](https://github.com/tariksharabaty/mega-copper-golems)**
-- **[torchmanator](https://github.com/tariksharabaty/torchmanator)** · **[invisible-beacon-beam](https://github.com/tariksharabaty/invisible-beacon-beam)** · **[turkish-translate](https://github.com/tariksharabaty/turkish-translate)**
+- **Web & Desktop:** [oidioom-web](https://github.com/tariksharabaty/oidioom-web) · [gear](https://github.com/tariksharabaty/gear)
+- **Mobile:** [sayflow](https://github.com/tariksharabaty/sayflow) · [kampus-asistani](https://github.com/tariksharabaty/kampus-asistani) · [nefs](https://github.com/tariksharabaty/nefs) · [pharmago](https://github.com/tariksharabaty/pharmago) · [neonik](https://github.com/tariksharabaty/neonik)
+- **Game Tooling:** [o-lib](https://github.com/tariksharabaty/o-lib) · [advanced-enchant](https://github.com/tariksharabaty/advanced-enchant) · [fast-miner](https://github.com/tariksharabaty/fast-miner) · [fast-tree](https://github.com/tariksharabaty/fast-tree) · [purple-stick](https://github.com/tariksharabaty/purple-stick) · [slot-for-elytra](https://github.com/tariksharabaty/slot-for-elytra) · [bonebone](https://github.com/tariksharabaty/bonebone) · [crystal-wand](https://github.com/tariksharabaty/crystal-wand) · [mega-copper-golems](https://github.com/tariksharabaty/mega-copper-golems) · [torchmanator](https://github.com/tariksharabaty/torchmanator) · [invisible-beacon-beam](https://github.com/tariksharabaty/invisible-beacon-beam) · [turkish-translate](https://github.com/tariksharabaty/turkish-translate)
 
 </details>
-
----
-
-<p align="center">
-  <sub>© 2026 <b>Oidioom</b> · Türkiye · Founded by <a href="https://l.oidioom.com/tariksby">Tarek Sharabaty</a></sub>
-</p>
