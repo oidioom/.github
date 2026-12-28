@@ -4,7 +4,7 @@
 
 <h1 align="center">Oidioom</h1>
 
-<p align="center"><b>Independent software & game studio building Gear, mobile apps, and Minecraft mods.</b><br>
+<p align="center"><b>One ecosystem, one account, many products — independent software & design studio.</b><br>
 Founded by <a href="https://l.oidioom.com/tariksby">Tarek Sharabaty</a></p>
 
 <p align="center">
